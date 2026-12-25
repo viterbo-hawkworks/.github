@@ -26,9 +26,22 @@ HAWK WORKS projects connect areas of study that are physically and curricularly 
 
 ## This GitHub organization
 
-This organization is the public record of the **HAWK WORKS drone and avionics project stream** — the payload standard, the Pixhawk carrier work, and the HW-400 through HW-800 aircraft. It exists so the next group of students can find what was built, what state it is in, and why decisions were made.
+This organization is the public record of **HAWK WORKS projects — all of them**, not just drones. Right now it documents the **drone and avionics project stream** in depth: the payload standard, the Pixhawk carrier work, and the HW-400 through HW-800 aircraft. Other HAWK WORKS work is being added next, starting with the **ELeMEnt-Health trishaw** and the **Skinner box** project.
+
+It exists so the next group of students can find what was built, what state it is in, and why decisions were made — whether the project flies, rolls, or sits on a lab bench.
 
 It is maintained by alumni as an **interim custodian** and is intended for handover to Viterbo University. It is **not yet an official Viterbo University account**. See [OWNERSHIP.md](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/OWNERSHIP.md) for the handover plan.
+
+## Project streams
+
+HAWK WORKS is broader than any one project. Each stream gets its own records here; the handbook ties them together.
+
+| Project stream | What it is | Records |
+|---|---|---|
+| **Drone and avionics** | HW-400 through HW-800 fleet, Payload Standard, Pixhawk 6X carrier reference, unfinished avionics-plate PCB | **Live now** — see [Aircraft](#aircraft) and [Start here](#start-here) |
+| **ELeMEnt-Health trishaw** | Adaptive trishaw work with nursing, business, and engineering students and community partners | **Coming next** — project records to be added |
+| **Skinner box** | HAWK WORKS project record | **Coming next** — project records to be added |
+| **Other HAWK WORKS projects** | HAWK WORKS Connect, ARCH, RESULTS, HEAT, BE-SAFE, and future capstone teams | Listed on the [official HAWK WORKS page](https://www.viterbo.edu/academics/college-engineering-letters-sciences/school-stem/hawk-works); records not yet in this organization |
 
 ## Start here
 
@@ -40,7 +53,7 @@ It is maintained by alumni as an **interim custodian** and is intended for hando
 | **[Avionics Plate](https://github.com/viterbo-hawkworks/avionics-plate)** | The unfinished KiCad Pixhawk 6X carrier PCB project and its recovery record |
 | **[Brand guide](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/brand.md)** | How HAWK WORKS uses Viterbo's colors, typography, V-Hawk mascot, and voice across these repositories |
 
-## Aircraft
+## Aircraft — drone and avionics stream
 
 Each airframe class has its own repository. Individual aircraft live in numbered unit folders inside their class repo.
 
@@ -67,7 +80,7 @@ Visit the **[official HAWK WORKS page](https://www.viterbo.edu/academics/college
 
 ## Contributing and handover
 
-If you were part of HAWK WORKS and have corrections, files, photos, or hardware notes, open an issue on the relevant repository or read [How to contribute](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/how-to-contribute.md).
+If you were part of HAWK WORKS and have corrections, files, photos, or project notes — drone-related or not — open an issue on the relevant repository or read [How to contribute](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/how-to-contribute.md).
 
 The HAWK WORKS name and the Viterbo University and V-Hawk marks are trademarks of Viterbo University. Brand use in this organization follows the [Viterbo Brand Guidelines](https://www.viterbo.edu/sites/default/files/2021-03/ViterboBrandGuidelines2021_0.pdf) and is documented in the [brand guide](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/brand.md). Content licensing is still under discussion; see [OWNERSHIP.md](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/OWNERSHIP.md).
 
