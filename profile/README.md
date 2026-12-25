@@ -42,14 +42,16 @@ It is maintained by alumni as an **interim custodian** and is intended for hando
 
 ## Aircraft
 
-| Aircraft | Repo | Notes |
-|---|---|---|
-| HW-600 | [`hw-600`](https://github.com/viterbo-hawkworks/hw-600) | Early hexacopter; base for the third-year rebuilds |
-| HW-601 | [`hw-601`](https://github.com/viterbo-hawkworks/hw-601) | Twin to HW-600 |
-| HW-602 | [`hw-602`](https://github.com/viterbo-hawkworks/hw-602) | Never built — parts only |
-| HW-400 / HW-401 | [`hw-400`](https://github.com/viterbo-hawkworks/hw-400) / [`hw-401`](https://github.com/viterbo-hawkworks/hw-401) | Training quadcopters |
-| HW-610 / HW-620 / HW-630 | [`hw-610`](https://github.com/viterbo-hawkworks/hw-610) / [`hw-620`](https://github.com/viterbo-hawkworks/hw-620) / [`hw-630`](https://github.com/viterbo-hawkworks/hw-630) | Third-year project: three teams, Pixhawk 6X, built to the Payload Standard |
-| HW-800 | [`hw-800`](https://github.com/viterbo-hawkworks/hw-800) | Early octocopter |
+Each airframe class has its own repository. Individual aircraft live in numbered unit folders inside their class repo.
+
+| Class | Repo | Aircraft | Notes |
+|---|---|---|---|
+| 4-prop class 0 | [`hw-40x`](https://github.com/viterbo-hawkworks/hw-40x) | HW-400, HW-401 | Training quadcopters |
+| 6-prop class 0 | [`hw-60x`](https://github.com/viterbo-hawkworks/hw-60x) | HW-600, HW-601, HW-602 | Early hexacopters; HW-602 was never built (parts only) |
+| 6-prop class 1 | [`hw-61x`](https://github.com/viterbo-hawkworks/hw-61x) | HW-610 | Third-year team build, Pixhawk 6X, built to the Payload Standard |
+| 6-prop class 2 | [`hw-62x`](https://github.com/viterbo-hawkworks/hw-62x) | HW-620 | Third-year team build, Pixhawk 6X, built to the Payload Standard |
+| 6-prop class 3 | [`hw-63x`](https://github.com/viterbo-hawkworks/hw-63x) | HW-630 | Third-year team build, Pixhawk 6X, built to the Payload Standard |
+| 8-prop class 0 | [`hw-80x`](https://github.com/viterbo-hawkworks/hw-80x) | HW-800 | Early octocopter |
 
 ## Why "HAWK WORKS"?
 
