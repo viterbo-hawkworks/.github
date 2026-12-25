@@ -2,14 +2,13 @@
 
 The **HawkWorks** program is Viterbo University's student drone program. This organization is the shared record of its aircraft, hardware standards, design decisions, and revival work — so no cohort has to start from zero.
 
-> **Status:** rebuilt from alumni memory starting 2026-12-25 and **not yet verified** against original files or hardware. Items marked **TBC** need confirmation. Interim custodian: Jon Fortney. Intended home: Viterbo University. See [ownership and handover](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/OWNERSHIP.md).
+> **Status:** program history is being compiled from alumni input; the third-year payload and avionics plate design files were supplied by their creator on 2026-12-25. Items marked **TBC** still need confirmation. Interim custodian: Jon Fortney. Intended home: Viterbo University. See [ownership and handover](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/OWNERSHIP.md).
 
 ## Start here
 
 - **[HawkWorks Handbook](https://github.com/viterbo-hawkworks/hawkworks-handbook)** — history, naming rules, fleet register, where-is-everything, open questions, how to contribute
-- **[Payload Standard](https://github.com/viterbo-hawkworks/payload-standard)** — recovered third-year payload interface standard: spec, Python CAD, exports *(draft for review)*
-- **[Avionics Plate Standard](https://github.com/viterbo-hawkworks/avionics-plate-standard)** — recovered third-year avionics plate standard *(draft for review)*
-- **[avionics-plate](https://github.com/viterbo-hawkworks/avionics-plate)** — unfinished KiCad Pixhawk 6X carrier PCB *(KiCad design files still not recovered)*
+- **[Payload & Avionics Plate Standards](https://github.com/viterbo-hawkworks/avionics-standards)** — the combined third-year standard (Bottom Plate / payload interface + Avionics Plate): specification, original Fusion 360 files, Python CAD package, and STEP/STL exports
+- **[avionics-plate](https://github.com/viterbo-hawkworks/avionics-plate)** — the unfinished KiCad Pixhawk 6X carrier PCB *(KiCad design files not uploaded yet)*
 
 ## Fleet at a glance
 
@@ -19,7 +18,7 @@ The **HawkWorks** program is Viterbo University's student drone program. This or
 | HW-601 | [`hw-601`](https://github.com/viterbo-hawkworks/hw-601) | Twin to HW-600 |
 | HW-602 | [`hw-602`](https://github.com/viterbo-hawkworks/hw-602) | Never built — parts only |
 | HW-400 / HW-401 | [`hw-400`](https://github.com/viterbo-hawkworks/hw-400) / [`hw-401`](https://github.com/viterbo-hawkworks/hw-401) | Training aircraft |
-| HW-610 / HW-620 / HW-630 | [`hw-610`](https://github.com/viterbo-hawkworks/hw-610) / [`hw-620`](https://github.com/viterbo-hawkworks/hw-620) / [`hw-630`](https://github.com/viterbo-hawkworks/hw-630) | Third-year project: three teams, Pixhawk 6X, new payload and avionics plate standards |
+| HW-610 / HW-620 / HW-630 | [`hw-610`](https://github.com/viterbo-hawkworks/hw-610) / [`hw-620`](https://github.com/viterbo-hawkworks/hw-620) / [`hw-630`](https://github.com/viterbo-hawkworks/hw-630) | Third-year project: three teams, Pixhawk 6X, built to the combined `avionics-standards` |
 | HW-800 | [`hw-800`](https://github.com/viterbo-hawkworks/hw-800) | Early 8-prop aircraft |
 
 ## How to help
